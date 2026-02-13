@@ -1,0 +1,17 @@
+name: real_time_location_tracker
+description: A Flutter project for Google Maps & Geolocator Assignment.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_maps_flutter: ^2.6.0
+  geolocator: ^10.1.0
+
+flutter:
+  uses-material-design: true
